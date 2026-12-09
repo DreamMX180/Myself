@@ -12,8 +12,8 @@
     ["AUG 2024", "STOCK PREDICTION", "#stock"],
     ["DEC 2024", "OPTIONS HEATMAP", "#options"],
     ["MAY 2026", "B.S. CS", "#ledger"],
-    ["OCT 2026", "OPENNOTE v0.1.0", "#opennote"],
-    ["NOV 2026", "UNINSTALLPRO", "#uninstall"],
+    ["NOV 2026", "OPENNOTE v0.1.0 RELEASED", "#opennote"],
+    ["DEC 2026", "UNINSTALLPRO v1.1 RELEASED", "#uninstall"],
     ["2028", "M.S. CS — DREXEL", "#ledger"]
   ];
   var textPath = document.getElementById("tape-text");
